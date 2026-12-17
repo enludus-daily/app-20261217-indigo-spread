@@ -125,6 +125,8 @@ struct HomeView: View {
         Text(s)
             .font(Theme.label(11, weight: .bold))
             .monospacedDigit()
+            .lineLimit(1)
+            .fixedSize()
             .foregroundStyle(Theme.ink)
             .padding(.horizontal, 7)
             .padding(.vertical, 3)

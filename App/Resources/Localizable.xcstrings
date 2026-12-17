@@ -136,7 +136,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld cells to go. Dye the same cloth again — no penalty."
+            "value": "Cells left to dye: %lld. Try the same cloth again — no penalty."
           }
         }
       }

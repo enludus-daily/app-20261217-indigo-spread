@@ -22,7 +22,7 @@ EN = {
     "あいぞめ広げ": "Indigo Spread",
     "あいぞめ広げ Pro": "Indigo Spread Pro",
     "あいぞめ広げ：%@ %@・お手本と %@\n%@": "Indigo Spread: %@ %@ · %@ like the pattern\n%@",
-    "あと %lld マス。同じ布で、もう一度染められます（減点なし）。": "%lld cells to go. Dye the same cloth again — no penalty.",
+    "あと %lld マス。同じ布で、もう一度染められます（減点なし）。": "Cells left to dye: %lld. Try the same cloth again — no penalty.",
     "あと 20 枚の布（11〜30）": "20 more cloths (11–30)",
     "あなたの布": "Yours",
     "いまは App Store につながりません。少しあとでもう一度。": "Can't reach the App Store right now. Please try again soon.",
