@@ -90,7 +90,6 @@ struct HomeView: View {
                                 .foregroundStyle(i < stars ? Theme.gold : Theme.ink.opacity(0.4))
                         }
                     }
-                    Spacer(minLength: 0)
                     Label {
                         Text(streak > 0 ? LocalizedStringKey("連続 \(streak) 日") : LocalizedStringKey("今日から連続をはじめよう"))
                             .monospacedDigit()
