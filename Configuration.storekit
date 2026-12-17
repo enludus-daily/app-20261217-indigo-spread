@@ -1,0 +1,21 @@
+{
+  "identifier" : "B3E1C0DE-0039-4BE1-A000-000000000039",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "480",
+      "familyShareable" : true,
+      "internalID" : "6743200039",
+      "localizations" : [
+        { "description" : "20 枚の布の追加・もどす・布の種類 2 つ", "displayName" : "あいぞめ広げ Pro", "locale" : "ja" },
+        { "description" : "20 more cloths, undo, 2 fabrics", "displayName" : "Indigo Spread Pro", "locale" : "en_US" }
+      ],
+      "productID" : "com.enludus.daily.039.pro",
+      "referenceName" : "Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_failTransactionsEnabled" : false, "_locale" : "ja", "_storefront" : "JPN", "_storeKitErrors" : [] },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}

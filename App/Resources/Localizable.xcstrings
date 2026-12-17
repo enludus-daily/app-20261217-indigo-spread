@@ -1,42 +1,1052 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%@ で買う（1 回だけ）": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Buy for %@ (one time)"
           }
         }
       }
     },
-    "リセット": {
+    "%lld マス": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "%lld cells"
           }
         }
       }
     },
-    "1 たす": {
+    "%lld 手": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "%lld moves"
           }
         }
       }
     },
-    "回数 %lld": {
+    "1 枚に 1 回": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "Once per cloth"
+          }
+        }
+      }
+    },
+    "11〜30 は Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "11–30 are Pro"
+          }
+        }
+      }
+    },
+    "2 手残す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 spare"
+          }
+        }
+      }
+    },
+    "Pro について": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Pro"
+          }
+        }
+      }
+    },
+    "Pro をもどしました。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro restored."
+          }
+        }
+      }
+    },
+    "Pro を使っています": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro"
+          }
+        }
+      }
+    },
+    "¥480 で買う（1 回だけ）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buy for ¥480 (one time)"
+          }
+        }
+      }
+    },
+    "あいぞめ広げ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indigo Spread"
+          }
+        }
+      }
+    },
+    "あいぞめ広げ Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indigo Spread Pro"
+          }
+        }
+      }
+    },
+    "あいぞめ広げ：%@ %@・お手本と %@\n%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indigo Spread: %@ %@ · %@ like the pattern\n%@"
+          }
+        }
+      }
+    },
+    "あと %lld マス。同じ布で、もう一度染められます（減点なし）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld cells to go. Dye the same cloth again — no penalty."
+          }
+        }
+      }
+    },
+    "あと 20 枚の布（11〜30）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 more cloths (11–30)"
+          }
+        }
+      }
+    },
+    "あなたの布": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yours"
+          }
+        }
+      }
+    },
+    "いまは App Store につながりません。少しあとでもう一度。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't reach the App Store right now. Please try again soon."
+          }
+        }
+      }
+    },
+    "お手本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pattern"
+          }
+        }
+      }
+    },
+    "お手本 8 割": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "80% match"
+          }
+        }
+      }
+    },
+    "お手本と合う": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pattern match"
+          }
+        }
+      }
+    },
+    "お手本どおり": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfect match"
+          }
+        }
+      }
+    },
+    "お手本どおりに染める": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dye it to the pattern"
+          }
+        }
+      }
+    },
+    "お手本の濃い所まで広がったときに同じ壺をもう一度選ぶと、星が 1 つ増える。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When your stain covers the pattern's dark area, pick the same pot again for one more star."
+          }
+        }
+      }
+    },
+    "お手本の濃い所まで広がったら、同じ壺をもう一度。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Once you cover the dark area, dip in the same pot again."
+          }
+        }
+      }
+    },
+    "お試し 1 回": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 free try"
+          }
+        }
+      }
+    },
+    "こつ：いちばん多く広がる色だけでなく、次に広がる色も見ておく。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tip: don't just take the biggest spread — look one dip ahead."
+          }
+        }
+      }
+    },
+    "これまでに染めた反物": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fabric dyed so far"
+          }
+        }
+      }
+    },
+    "つぎへ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "とばす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        }
+      }
+    },
+    "はじめの案内をもう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the intro again"
+          }
+        }
+      }
+    },
+    "ほか": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More"
+          }
+        }
+      }
+    },
+    "もう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Again"
+          }
+        }
+      }
+    },
+    "もっと深い藍へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go deeper into indigo"
+          }
+        }
+      }
+    },
+    "もどす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "もどす（1 枚に 1 回）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo (once per cloth)"
+          }
+        }
+      }
+    },
+    "もどせる購入は見つかりませんでした。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchases to restore."
+          }
+        }
+      }
+    },
+    "もどる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      }
+    },
+    "今日から連続をはじめよう": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start a streak today"
+          }
+        }
+      }
+    },
+    "今日の布": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's Cloth"
+          }
+        }
+      }
+    },
+    "今日の布と 1〜10 の布は、ずっと無料。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's Cloth and cloths 1–10 are free forever."
+          }
+        }
+      }
+    },
+    "使った": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used"
+          }
+        }
+      }
+    },
+    "刈安": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold"
+          }
+        }
+      }
+    },
+    "効果音": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound effects"
+          }
+        }
+      }
+    },
+    "反": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bolts"
+          }
+        }
+      }
+    },
+    "同じ壺で、もう一段濃く": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Same pot, one shade deeper"
+          }
+        }
+      }
+    },
+    "同じ色を続けて選ぶと、いまの染みが 1 段濃くなる（3 段まで）。お手本の濃い所と 8 割合えば星がもう 1 つ。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick the same color again and your whole stain gets one shade darker (up to 3). Match 80% of the pattern's shades for another star."
+          }
+        }
+      }
+    },
+    "墨": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ink"
+          }
+        }
+      }
+    },
+    "壺の上に、広がるマスの数を見せる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show how many cells each pot spreads to"
+          }
+        }
+      }
+    },
+    "壺を選ぶと、左上の染みがその色になって広がる。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a pot: the stain in the top-left turns that color and spreads."
+          }
+        }
+      }
+    },
+    "壺を選ぶと、染みが広がる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a pot, watch it spread"
+          }
+        }
+      }
+    },
+    "大きな布、5 色の壺、2 回の媒染、濃さ 3 段のお手本。どの布も、解き手で星 3 の手順があると確かめてある。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bigger cloths, five dye pots, two mordants and three-shade patterns. Every one is verified by a solver to have a 3-star route."
+          }
+        }
+      }
+    },
+    "媒染": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mordant"
+          }
+        }
+      }
+    },
+    "媒染 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mordant %lld"
+          }
+        }
+      }
+    },
+    "媒染は手数を使わず、まだの所の色を 1 つずらす。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mordant costs no move and shifts every undyed color by one."
+          }
+        }
+      }
+    },
+    "工房へもどる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to workshop"
+          }
+        }
+      }
+    },
+    "左上の染みが選んだ色に変わり、となりの同じ色のマスへしみ込む。決まった手数で布を全部染めれば染め上がり。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The stain in the top-left takes the color you pick and seeps into matching neighbors. Dye the whole cloth within the move limit to finish."
+          }
+        }
+      }
+    },
+    "布 %lld/%lld マス": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloth %lld/%lld cells"
+          }
+        }
+      }
+    },
+    "布が乾いた": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The cloth dried"
+          }
+        }
+      }
+    },
+    "布の種類": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fabric"
+          }
+        }
+      }
+    },
+    "布の種類 2 つ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 more fabrics"
+          }
+        }
+      }
+    },
+    "手": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "moves"
+          }
+        }
+      }
+    },
+    "手数を 2 つ残して染め上げると星 3。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finish with 2 moves to spare for 3 stars."
+          }
+        }
+      }
+    },
+    "承認を待っています。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval."
+          }
+        }
+      }
+    },
+    "振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "星": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stars"
+          }
+        }
+      }
+    },
+    "星 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld stars"
+          }
+        }
+      }
+    },
+    "最初の布へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To the first cloth"
+          }
+        }
+      }
+    },
+    "染めきる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finish"
+          }
+        }
+      }
+    },
+    "染めたマス": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cells dyed"
+          }
+        }
+      }
+    },
+    "染めた・もう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dyed · again"
+          }
+        }
+      }
+    },
+    "染める": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dye"
+          }
+        }
+      }
+    },
+    "染め上がり": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dyed!"
+          }
+        }
+      }
+    },
+    "染め上げ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished"
+          }
+        }
+      }
+    },
+    "次の布へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next cloth"
+          }
+        }
+      }
+    },
+    "残り": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left"
+          }
+        }
+      }
+    },
+    "残りの手数": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moves left"
+          }
+        }
+      }
+    },
+    "消すと、布を見て数えながら染めます（上級者向け）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off to count cells yourself (for experts)."
+          }
+        }
+      }
+    },
+    "物干し 30 枚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drying Line · 30"
+          }
+        }
+      }
+    },
+    "第 %lld 枚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloth %lld"
+          }
+        }
+      }
+    },
+    "第 %lld 枚 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloth %lld %@"
+          }
+        }
+      }
+    },
+    "第 %lld 枚・%lld 手": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloth %lld · %lld moves"
+          }
+        }
+      }
+    },
+    "糸で縛った所は白く残り、回り道になる。媒染は手数を使わず、まだの所の色を 1 つずつずらす。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tied spots stay white and force a detour. Mordant costs no move and shifts every undyed color by one."
+          }
+        }
+      }
+    },
+    "糸で縛った所（絞り）は染まらない。回り道を読む。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tied spots (shibori) never take dye. Plan your way around."
+          }
+        }
+      }
+    },
+    "結果を共有": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share result"
+          }
+        }
+      }
+    },
+    "絞り": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shibori"
+          }
+        }
+      }
+    },
+    "絞りと媒染を読む": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the ties and mordant"
+          }
+        }
+      }
+    },
+    "絹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silk"
+          }
+        }
+      }
+    },
+    "綿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cotton"
+          }
+        }
+      }
+    },
+    "綿のほかに、太い糸の麻と、光る絹。物干しの布も変わる。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beyond cotton: coarse linen and shimmering silk. Your drying line changes too."
+          }
+        }
+      }
+    },
+    "若竹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bamboo"
+          }
+        }
+      }
+    },
+    "茜": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Madder"
+          }
+        }
+      }
+    },
+    "藍": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indigo"
+          }
+        }
+      }
+    },
+    "藍染めの工房": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An indigo workshop"
+          }
+        }
+      }
+    },
+    "見え方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Display"
+          }
+        }
+      }
+    },
+    "記録は、この iPhone の中だけに保存します。外へ送りません。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your records stay on this iPhone. Nothing is sent anywhere."
+          }
+        }
+      }
+    },
+    "設定": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "買い切り。月ごとの支払いはありません。家族で共有できます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time purchase. No subscription. Family Sharing supported."
+          }
+        }
+      }
+    },
+    "買えませんでした。もう一度お試しください。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase failed. Please try again."
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore purchases"
+          }
+        }
+      }
+    },
+    "連続 %lld 日": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld-day streak"
+          }
+        }
+      }
+    },
+    "選びまちがえた壺・早すぎた重ね染めを 1 手もどせる。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take back a wrong pot or a too-early deepen, one move."
+          }
+        }
+      }
+    },
+    "重ねる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deepen"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "音と振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound & haptics"
+          }
+        }
+      }
+    },
+    "麻": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linen"
           }
         }
       }

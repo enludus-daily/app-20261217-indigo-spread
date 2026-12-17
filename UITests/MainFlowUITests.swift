@@ -13,10 +13,23 @@ enum MainFlow {
     static let launchArguments: [String] = ["-uiTestFresh"]
 
     /// 1 操作ずつ。各操作のあとに撮る。
+    /// ホーム → 第 1 枚：藍 → 墨 → もどす → 墨 → 茜 → 藍 → 刈安 → 墨 で染め上がり → 次の布へ → 第 2 枚で 2 手
     static let steps: [Step] = [
-        .tap("main.increment"),
-        .tap("main.increment"),
-        .tap("main.reset"),
+        .wait(1.0),
+        .tap("main.play"),
+        .tap("main.dye.0"),
+        .tap("main.dye.3"),
+        .tap("main.undo"),
+        .tap("main.dye.3"),
+        .tap("main.dye.1"),
+        .tap("main.dye.0"),
+        .tap("main.dye.2"),
+        .tap("main.dye.3"),
+        .wait(1.0),
+        .tap("main.next"),
+        .wait(1.0),
+        .tap("main.dye.2"),
+        .tap("main.dye.0"),
     ]
 }
 
