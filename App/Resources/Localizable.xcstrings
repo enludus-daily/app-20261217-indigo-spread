@@ -451,12 +451,12 @@
         }
       }
     },
-    "同じ色を続けて選ぶと、いまの染みが 1 段濃くなる（3 段まで）。お手本の濃い所と 8 割合えば星がもう 1 つ。": {
+    "同じ色を続けて選ぶと、いまの染みが 1 段濃くなる（3 段まで）。染め上がると、その濃さのとおり藍に仕上がる。お手本と 8 割合えば星がもう 1 つ。": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick the same color again and your whole stain gets one shade darker (up to 3). Match 80% of the pattern's shades for another star."
+            "value": "Pick the same color again and your whole stain gets one shade darker (up to 3). When finished, the cloth sets in indigo with exactly those shades. Match 80% of the pattern for another star."
           }
         }
       }

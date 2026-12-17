@@ -38,7 +38,7 @@ struct DyeView: View {
                     }
                     .frame(maxWidth: .infinity)
                     sidePanel
-                        .frame(width: 300)
+                        .frame(width: 340)
                 }
                 .padding(.horizontal, 24)
                 .padding(.vertical, 12)
@@ -131,8 +131,31 @@ struct DyeView: View {
         .accessibilityIdentifier("dye.target")
     }
 
-    /// 残りの手数と、星の 3 つの条件（1 行）
+    /// 残りの手数と、星の 3 つの条件（1 行。広い画面では 2 段）
+    @ViewBuilder
     private var statusLine: some View {
+        if wide {
+            VStack(alignment: .leading, spacing: 8) {
+                movesLabel
+                HStack(spacing: 6) { goals }
+            }
+        } else {
+            HStack(alignment: .center, spacing: 10) {
+                movesLabel
+                Spacer(minLength: 0)
+                goals
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var goals: some View {
+        goalChip(LocalizedStringKey("染めきる"), on: d.finished)
+        goalChip(LocalizedStringKey("お手本 8 割"), on: d.finished && d.matchesPattern)
+        goalChip(LocalizedStringKey("2 手残す"), on: d.movesLeft >= 2)
+    }
+
+    private var movesLabel: some View {
         HStack(alignment: .center, spacing: 10) {
             HStack(alignment: .firstTextBaseline, spacing: 3) {
                 Text("残り")
@@ -150,10 +173,6 @@ struct DyeView: View {
             .fixedSize()
             .accessibilityElement(children: .combine)
             .accessibilityIdentifier("dye.moves")
-            Spacer(minLength: 0)
-            goalChip(LocalizedStringKey("染めきる"), on: d.finished)
-            goalChip(LocalizedStringKey("お手本 8 割"), on: false)
-            goalChip(LocalizedStringKey("2 手残す"), on: d.movesLeft >= 2)
         }
     }
 
@@ -191,7 +210,7 @@ struct DyeView: View {
                         Spacer()
                         ClothPin()
                     }
-                    .frame(width: size.width - 24)
+                    .frame(width: max(0, size.width - 24))
                     .offset(y: 8)
                 }
                 .frame(width: min(proxy.size.width, size.width + 40), height: poleH)
@@ -199,7 +218,7 @@ struct DyeView: View {
                 clothFace(size: size, cs: cs)
                     .shadow(color: Theme.beamDark.opacity(0.25), radius: 6, x: 0, y: 4)
             }
-            .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
+            .frame(width: proxy.size.width, height: proxy.size.height, alignment: wide ? .center : .top)
         }
     }
 

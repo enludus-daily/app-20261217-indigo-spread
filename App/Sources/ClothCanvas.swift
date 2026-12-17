@@ -11,9 +11,13 @@ enum CellLook: Equatable, Sendable {
 }
 
 extension CellLook {
-    /// 染めている途中の布
+    /// 染め上がった布は藍で仕上がる（重ねた回数のぶん濃く出る）。お手本・物干しも藍の濃さで描く
+    static let finishColor = 0
+
+    /// 染めている途中の布（染め上がったら藍の濃さで）
     static func looks(_ d: Dyeing, wave: [Int: Int] = [:], waveMax: Int = 0, progress: Double = 1) -> [CellLook] {
         let s = d.state
+        let color = d.finished ? finishColor : s.cur
         return (0..<d.cloth.count).map { i in
             if d.cloth.isBound(i) { return .bound }
             if s.stain[i] {
@@ -23,7 +27,7 @@ extension CellLook {
                     let span = Double(max(1, waveMax + 1))
                     a = max(0, min(1, progress * (span + 1.5) - Double(rank)))
                 }
-                return .dyed(s.cur, s.depth[i], a)
+                return .dyed(color, s.depth[i], a)
             }
             return .pale(s.color[i])
         }
@@ -31,7 +35,7 @@ extension CellLook {
 
     /// お手本（染め上がりの見本）
     static func target(_ c: Cloth) -> [CellLook] {
-        (0..<c.count).map { i in c.isBound(i) ? .bound : .dyed(c.targetColor, c.target[i], 1) }
+        (0..<c.count).map { i in c.isBound(i) ? .bound : .dyed(finishColor, c.target[i], 1) }
     }
 
     /// 物干しの小さな絵：染め上げた布はその濃さで、まだの布は下染めのまま
@@ -39,7 +43,7 @@ extension CellLook {
         if let dyed {
             let depth = dyed.depthList
             return (0..<c.count).map { i in
-                c.isBound(i) || i >= depth.count ? .bound : .dyed(dyed.color, max(1, depth[i]), 1)
+                c.isBound(i) || i >= depth.count ? .bound : .dyed(finishColor, max(1, depth[i]), 1)
             }
         }
         return (0..<c.count).map { i in c.isBound(i) ? .bound : .pale(c.cells[i]) }
@@ -112,7 +116,7 @@ enum ClothPainter {
             for i in 0..<min(looks.count, cols * rows) where isDyed(i) {
                 guard case .dyed(let c, _, _) = looks[i] else { continue }
                 let r = rect(i)
-                let col = Theme.dye(c, depth: 1).opacity(0.38)
+                let col = Theme.dye(c, depth: 1).opacity(0.24)
                 let bleed = max(1.5, cs * 0.12)
                 let row = i / cols, cc = i % cols
                 if row > 0, !isDyed(i - cols), !isBound(looks[i - cols]) {

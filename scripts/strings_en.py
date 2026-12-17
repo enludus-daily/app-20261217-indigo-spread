@@ -54,7 +54,7 @@ EN = {
     "効果音": "Sound effects",
     "反": "bolts",
     "同じ壺で、もう一段濃く": "Same pot, one shade deeper",
-    "同じ色を続けて選ぶと、いまの染みが 1 段濃くなる（3 段まで）。お手本の濃い所と 8 割合えば星がもう 1 つ。": "Pick the same color again and your whole stain gets one shade darker (up to 3). Match 80% of the pattern's shades for another star.",
+    "同じ色を続けて選ぶと、いまの染みが 1 段濃くなる（3 段まで）。染め上がると、その濃さのとおり藍に仕上がる。お手本と 8 割合えば星がもう 1 つ。": "Pick the same color again and your whole stain gets one shade darker (up to 3). When finished, the cloth sets in indigo with exactly those shades. Match 80% of the pattern for another star.",
     "墨": "Ink",
     "壺の上に、広がるマスの数を見せる": "Show how many cells each pot spreads to",
     "壺を選ぶと、左上の染みがその色になって広がる。": "Pick a pot: the stain in the top-left turns that color and spreads.",

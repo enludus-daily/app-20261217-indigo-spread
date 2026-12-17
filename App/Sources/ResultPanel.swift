@@ -119,13 +119,7 @@ struct ResultPanel: View {
             .accessibilityIdentifier("main.retry")
             if d.finished {
                 if let next = app.nextStage(after: d.cloth) {
-                    Button {
-                        dismiss()
-                        Task { @MainActor in
-                            try? await Task.sleep(for: .milliseconds(350))
-                            app.open(next)
-                        }
-                    } label: {
+                    Button { app.openNext(next) } label: {
                         Text("次の布へ")
                             .font(Theme.title(17))
                             .foregroundStyle(.white)

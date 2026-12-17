@@ -144,6 +144,24 @@ final class AppModel {
         }
     }
 
+    /// 結果の「次の布へ」：いまの布の画面を、次の布に入れかえる（戻って開き直さない。UI テストでは動きなし）
+    func openNext(_ cloth: Cloth) {
+        guard canPlay(cloth) || Catalog.isPro(cloth) else { return }
+        if Catalog.isPro(cloth) && !isPro {
+            showPaywall = true
+            return
+        }
+        var t = Transaction()
+        t.disablesAnimations = options.calm
+        withTransaction(t) {
+            if path.isEmpty {
+                path.append(.cloth(cloth.id))
+            } else {
+                path[path.count - 1] = .cloth(cloth.id)
+            }
+        }
+    }
+
     func nextStage(after cloth: Cloth) -> Cloth? {
         guard !cloth.isDaily, cloth.id < Catalog.stages.count else { return nil }
         return Catalog.stage(cloth.id + 1)
