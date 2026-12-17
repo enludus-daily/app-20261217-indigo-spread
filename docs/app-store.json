@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
-  "secondaryCategory": "",
+  "name": "あいぞめ広げ",
+  "subtitle": "一色ずつ染め広げる布のパズル",
+  "primaryCategory": "GAMES",
+  "secondaryCategory": "ENTERTAINMENT",
   "supportUrl": "https://github.com/enludus-daily/app-20261217-indigo-spread/issues",
   "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261217-indigo-spread/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "keywords": "パズル,藍染め,染め物,色塗り,色,広げる,脳トレ,頭の体操,ひとり遊び,毎日,オフライン,布,絞り",
+  "promotionalText": "壺を選ぶと、染みが布にしみ込んで広がる。同じ壺でもう一段濃く——お手本の藍の濃さまで読んで、手数内に染め上げよう。毎日かわる今日の布も。",
+  "description": "白木の染め工房で、生成りの布を一色ずつ染め広げるパズルです。\n\n■ 遊び方\n・下の壺（藍・茜・刈安・墨・若竹）を選ぶと、左上の染みがその色に変わり、となりの同じ色のマスへしみ込みます\n・決まった手数で布を全部染めれば染め上がり\n・手数を使いきっても、同じ布で何度でもやり直せます（減点なし）\n\n■ 重ね染め\n同じ壺を続けて選ぶと、いまの染みが 1 段濃くなります（3 段まで）。あとから染まった所は淡いまま。お手本の濃い所まで広がった瞬間を読みましょう。\n\n■ 絞りと媒染\n・糸で縛った所は白く残り、回り道になります\n・媒染は手数を使わず、まだ染まっていない所の色を 1 つずつずらします。離れた色が一気につながることも\n\n■ 星\n染め上げて 1 つ、お手本の濃さと 8 割合えば 2 つ、手数を 2 つ残せば 3 つ。どの布も、星 3 の手順があることを確かめてあります。\n\n■ 中身\n・30 枚の布（1〜10 は無料）\n・毎日かわる「今日の布」と、続けた日数\n・染め上げた布は、あなたが染めたとおりの濃さで物干しに並びます\n・染めた反物の長さ\n\n■ Pro（買い切り ¥480）\n・11〜30 の 20 枚\n・もどす（1 枚に 1 回）\n・布の種類 2 つ（麻・絹）\n購入の復元に対応しています。\n\n記録はこの iPhone の中だけに保存し、外へ送りません。広告・ログインはありません。",
+  "whatToTest": "ホームの「次の布を染める」から第 1 枚を染めてください。下の壺（か布のマス）をタップすると、左上の染みがその色になって広がります。第 2 枚から、お手本の濃い所まで広がったら同じ壺をもう一度（重ね染め）。第 3 枚から絞り、第 5 枚から媒染が出ます。もどすは 1 回だけ無料で試せます。Pro の購入と復元（設定 > Pro について）も確かめてください。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Indigo Spread",
+    "subtitle": "Dye cloth, one color at a time",
+    "keywords": "puzzle,flood,fill,color,indigo,dye,shibori,spread,brain,logic,daily,offline,relaxing,craft",
+    "promotionalText": "Pick a dye pot and watch the stain seep across the cloth. Dip again to go one shade deeper and match the indigo pattern within the moves. A new cloth daily.",
+    "description": "Dye a plain cotton cloth one color at a time in a quiet indigo workshop.\n\nHOW TO PLAY\n• Pick a pot — Indigo, Madder, Gold, Ink or Bamboo. The stain in the top-left turns that color and seeps into matching neighbors\n• Dye the whole cloth within the move limit to finish\n• Ran out of moves? Dye the same cloth again any time, no penalty\n\nDEEPEN\nPick the same pot again and your whole stain gets one shade darker (up to 3). Cells that join later stay light. Read the moment your stain covers the pattern's dark area.\n\nSHIBORI & MORDANT\n• Tied spots stay white and force a detour\n• Mordant costs no move and shifts every undyed color by one — far-off colors can suddenly connect\n\nSTARS\n1 for finishing, 2 for matching 80% of the pattern's shades, 3 for keeping 2 moves spare. Every cloth is solver-verified to have a 3-star route.\n\nINSIDE\n• 30 cloths (1–10 free)\n• Today's Cloth, new every day, with your streak\n• Finished cloths hang on your drying line exactly as you dyed them\n• Total fabric dyed, in bolts\n\nPRO (one-time purchase)\n• 20 more cloths (11–30)\n• Undo (once per cloth)\n• 2 more fabrics (linen, silk)\nRestore Purchases supported.\n\nYour records stay on this iPhone. No ads, no account."
   }
 }
